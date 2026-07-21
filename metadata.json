@@ -1,0 +1,6 @@
+{
+  "name": "Chakma Connects",
+  "description": "Connecting the Chakma Community Worldwide - Find Friends, Life Partner & Build Meaningful Connections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
